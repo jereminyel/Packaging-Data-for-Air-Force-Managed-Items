@@ -1,0 +1,35 @@
+﻿{
+  "Metadata": {
+    "Id": "2740c907-20ce-4e41-8a4b-326006c1b036",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "NIIN",
+    "Theme": "Default",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "label": "Please select the file path for the input spreadsheet (contains NIIN, Packaging Level)",
+        "tableView": true,
+        "validate": {
+          "required": true
+        },
+        "key": "pleaseSelectTheFilePathForTheInputSpreadsheetContainsNiinPackagingLevel",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "type": "button",
+        "label": "Submit",
+        "key": "submit",
+        "disableOnInvalid": true,
+        "input": true,
+        "tableView": false
+      }
+    ]
+  }
+}

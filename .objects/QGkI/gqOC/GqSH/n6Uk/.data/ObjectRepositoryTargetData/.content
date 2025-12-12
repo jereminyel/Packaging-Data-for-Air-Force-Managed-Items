@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mFOGt_pgdE2E3P6jFAXxfw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="lts.cce.af.mil/spires" CVScreenId="94e67752-6b8c-4857-8695-d65f4d5e6df0" CvTextArea="70, 399, 314, 13" CvTextArgument="Print Ctrl+P" CvType="Text" DesignTimeRectangle="29, 390, 390, 32" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='Print Ctrl+P' role='menu item' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Print Ctrl+P' role='menu item' automationid='' check:text='Print Ctrl+P' /&gt;" Guid="5f85ae57-9b60-4cf3-bd30-049d2661c40f" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' idx='*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="59b909bf7183e724a8acd3ed0c4a8c48.png" xmlns="">0bYK4EErkj0ml4Gg6DNMvKg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

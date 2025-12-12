@@ -1,0 +1,14 @@
+﻿{
+  "Name": "list COGDELL.JEREMI.NYE…",
+  "Type": "Element",
+  "TaxonomyType": "Listbox",
+  "Id": "tc40qUqgc0anBnTA5TOi0Q",
+  "Reference": "jx537hyLX0OyHnlQennPYw/tc40qUqgc0anBnTA5TOi0Q",
+  "ParentRef": "jx537hyLX0OyHnlQennPYw/GqSHrQUDtUi_rYGt5sOYZw",
+  "Created": "2025-12-11T20:01:08.8125602Z",
+  "Updated": "2025-12-11T20:01:08.8125602Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9_TJNWaXgk2V71qzjvmM9w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="lts.cce.af.mil/spires" CVScreenId="c52d8e43-8427-4c96-aa1c-5e123b9428eb" CvElementArea="89, 762, 124, 34" CvTextArea="135, 772, 32, 13" CvTextArgument="Print" CvType="Button" DesignTimeRectangle="90, 763, 122, 32" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='SPIRES Home' role='document' /&gt;&lt;ctrl name='Print' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='SPIRES Home' role='document' /&gt;&lt;ctrl name='Print' role='push button' automationid='' check:fulltext='Print' /&gt;" Guid="77bd2e48-50f5-4354-993c-0cf29c9664cf" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='SPIRES Home and 1 more page - Work - Microsoft​ Edge' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="651030b6c4b0ae32e07c8ef3c059d885.png" xmlns="">0sumEoxBd_UGj1YVBJs60_A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

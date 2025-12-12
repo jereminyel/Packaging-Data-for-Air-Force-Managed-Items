@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Wc3MfY4UwEGfgrLIpNv3Fw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="lts.cce.af.mil/spires" DesignTimeRectangle="616, 338, 64, 29" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='ctl00_Menu1_1 ctl00_Menu1_3' aaname='logout' check:innerText='logout' /&gt;" Guid="3037f3e1-bf3d-4723-b5fb-4e8f2f7f7930" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SPIRES Home' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c714a60200c314d230bf5167863a75b0.png" xmlns="">0oqB4Fiqkg0aw-_9OgRfvBQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

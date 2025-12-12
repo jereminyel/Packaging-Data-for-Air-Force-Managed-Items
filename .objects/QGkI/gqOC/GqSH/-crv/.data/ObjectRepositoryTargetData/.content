@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="p_bVcJT39ke3ByhjFHjAXA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="federation.prod.cce.af.mil/pool/sso/authenticate/pki/10" DesignTimeRectangle="1595, 118, 672, 549" DesignTimeScaleFactor="1.5" FullSelectorArgument="&lt;ctrl name='Select a certificate for authentication' role='dialog' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Select a certificate for authentication' role='dialog' automationid='' check:fulltext='Select a certificate for authentication&amp;#xD;&amp;#xA;Close&amp;#xD;&amp;#xA;Site federation.prod.cce.af.mil:443 needs your credentials:&amp;#xD;&amp;#xA;COGDELL.JEREMI.NYEL.1646710266, DOD ID CA-71, Authentication - COGDELL.JEREMI.NYEL.1646710266, , 9/15/2025&amp;#xD;&amp;#xA;Certificate information&amp;#xD;&amp;#xA;OK&amp;#xD;&amp;#xA;Cancel' /&gt;" Guid="adb3cc30-7be3-4fdc-96f0-0539183b10a0" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='USAF Single Sign-On - Work - Microsoft​ Edge' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7432918b4bc548a5c7eeac0974207df5.png" xmlns="">0YZ68TEwXHkCtA5056irJ-A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

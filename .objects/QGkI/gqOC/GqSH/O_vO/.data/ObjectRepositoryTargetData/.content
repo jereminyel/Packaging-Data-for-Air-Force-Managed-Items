@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DOnW-kUFTkWmHzbt11CioA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="federation.prod.cce.af.mil/pool/sso/authenticate/pki/10" DesignTimeRectangle="2495, 517, 372, 110" DesignTimeScaleFactor="1.5" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='pki-login' tag='BUTTON' type='submit' class='idp-10 akam-button' aaname='PKI Login' check:innerText='PKI Login' /&gt;" Guid="7c5139e3-d9eb-4faf-ba2e-a39213a04e67" ScopeSelectorArgument="&lt;html app='msedge.exe' title='USAF Single Sign-On' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="39ca70ed22e4079bfa7f5a417bef666e.png" xmlns="">0XdCQ6crU6kuq1U3UZYIKcA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

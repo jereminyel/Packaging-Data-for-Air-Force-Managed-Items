@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VGlEeU-v_0yt0fs2p5FypA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="federation.prod.cce.af.mil/pool/sso/authenticate/pki/10" DesignTimeRectangle="1788, 1456, 264, 82" DesignTimeScaleFactor="1.5" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='' class='button-small' aaname='                 I Agree               ' check:innerText='I Agree' /&gt;" Guid="098b60b2-5e0f-400a-aefa-05866127d3a0" ScopeSelectorArgument="&lt;html app='msedge.exe' title='USAF Single Sign-On' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2cf1115e8ff793349791fc77c0668621.png" xmlns="">0srp5WnL1hEqBRXxhWZYy2Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

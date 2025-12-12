@@ -1,0 +1,14 @@
+﻿{
+  "Name": "I Agree",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "On0zfyiXB0CntQAiBHCpTA",
+  "Reference": "jx537hyLX0OyHnlQennPYw/On0zfyiXB0CntQAiBHCpTA",
+  "ParentRef": "jx537hyLX0OyHnlQennPYw/GqSHrQUDtUi_rYGt5sOYZw",
+  "Created": "2025-12-08T22:36:18.1828001Z",
+  "Updated": "2025-12-08T22:36:18.1828001Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

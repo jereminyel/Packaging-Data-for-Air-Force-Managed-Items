@@ -1,0 +1,14 @@
+﻿{
+  "Name": "PKI Login",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "O_vOKC1VCUurlWt0AN4wUw",
+  "Reference": "jx537hyLX0OyHnlQennPYw/O_vOKC1VCUurlWt0AN4wUw",
+  "ParentRef": "jx537hyLX0OyHnlQennPYw/GqSHrQUDtUi_rYGt5sOYZw",
+  "Created": "2025-12-08T22:36:58.9773127Z",
+  "Updated": "2025-12-08T22:36:58.9773127Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
